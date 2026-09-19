@@ -256,6 +256,8 @@ Knowing if anyone is using your thing and what's broken.
 - **[Vercel Analytics](https://vercel.com/analytics)** — Built into Vercel. Just turn it on.
 - **[Sentry](https://sentry.io)** — Error tracking. Catch bugs in production before users complain.
 - **[Logsnag](https://logsnag.com)** — Slack-like notifications for product events. Great for early-stage.
+- **[NextReset](https://nextreset.ai/)** — Tracks observed Codex reset history and official incident sources, with a browser-local personal timer for planning coding sessions. *I use it to review reset context before scheduling Codex work; it is unofficial and does not guarantee future timing.*
+
 
 ---
 
