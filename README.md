@@ -222,6 +222,7 @@ Most non-technical founders are drowning in their own ideas. Fix that here.
 - **[Heptabase](https://heptabase.com)** — Visual whiteboard meets card-based note-taking. Great for thinking through complex problems.
 - **[Tana](https://tana.inc)** — Outliner with structured fields. Powerful but steeper curve.
 - **[Logseq](https://logseq.com)** — Open-source Obsidian alternative.
+- **[ReMynd](https://remyndai.com)** — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 ---
 
